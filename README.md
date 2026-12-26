@@ -27,4 +27,10 @@ Komşuluk: iki arkadaş da oyundayken biri ötekinin evine gidebilir. Küçük b
 - Tuş: Qvantor, "UI Click Wooden", https://freesound.org/s/878238/
 - Tuş: Troube, "wooden button", https://freesound.org/s/686544/
 - Işık anahtarı: xkeril, "Mechanical switch (latch) 02", https://freesound.org/s/815493/
+- Kart motoru: Alexand, "CB400 start/idle" kaydı, https://freesound.org/s/362941/ (CC0)
+- Motosiklet: Singular_Estudio, "Yamaha Tenere 250 exhaust" kaydı, https://freesound.org/s/510230/ (CC0)
+- Kızak: kyles, "sled drag across snow" kaydı, https://freesound.org/s/450847/ (CC0)
+- Rüzgâr: SoundBiterSFX, "Heavy Whoosh", https://freesound.org/s/730959/ (CC0)
+- Çarpma: craigsmith, "Two cars crash" kaydı, https://freesound.org/s/675466/ (CC0)
+- Tok darbe: machine_831, "bump", https://freesound.org/s/257303/ (CC0)
 - Kapı, tok, hop, cam, bez: Kenney
