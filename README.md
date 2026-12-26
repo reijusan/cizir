@@ -2,6 +2,8 @@
 
 Telefonunun içinde yaşayan evcil hayvan. Kedi ya da köpek seç, yumurtadan çıkar, büyüt. Kayıt yalnız oynayanın tarayıcısında durur.
 
+Komşuluk: iki arkadaş da oyundayken biri ötekinin evine gidebilir. Küçük bir sunucu yalnız o sırada iki telefon arasında haber taşır (hayvanın adı, sahibin yazdığı ad, evin görünüşü); hiçbir şey kaydetmez.
+
 ## Kaynaklar
 - three.js (MIT, Three.js Authors)
 - Yazı tipi: Bricolage Grotesque (SIL OFL 1.1)
