@@ -6,7 +6,7 @@ Komşuluk: iki arkadaş da oyundayken biri ötekinin evine gidebilir. Küçük b
 
 ## Kaynaklar
 - three.js (MIT, Three.js Authors)
-- Yazı tipi: Bricolage Grotesque (SIL OFL 1.1)
+- Yazı tipi: Bricolage Grotesque, Kalam (SIL OFL 1.1)
 - Kedinin bütün miyavları tek kediden: Tyler31898, "Cat Chirps", https://freesound.org/people/Tyler31898/sounds/634174/ (CC0)
 - Mırlama: Kerzoven, "Cat Purr & Meow", https://opengameart.org/content/cat-purr-meow (CC0; başka bir kedi)
 - Köpeğin bütün sesleri tek köpekten, Olive: harveyism, "Dog Bark Growl Talk Studio Quality", https://freesound.org/people/harveyism/sounds/417514/ (CC0)
