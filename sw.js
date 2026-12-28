@@ -1,6 +1,6 @@
 /* internetsiz açılış: önce telefondaki kopya açılır, yenisi arkada indirilir ve bir sonraki açılışta gelir */
 const AD='cizir-1',ILK=['./','muzik.js','cizir.webmanifest','simge-180.png','simge-192.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(AD).then(c=>Promise.all(ILK.map(u=>c.add(u)))).then(()=>self.skipWaiting())));
+self.addEventListener('install',e=>e.waitUntil(caches.open(AD).then(c=>c.add(ILK[0]).then(()=>Promise.all(ILK.slice(1).map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('cizir-')&&x!==AD).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const iz=r=>(r.headers.get('etag')||r.headers.get('last-modified')||'').replace(/^W\//,'').replace(/-gzip"$/,'"');
 /* dosya değişmediyse yeniden indirmez */
